@@ -55,3 +55,12 @@ Design decisions, to do and ideas are in `DESIGN.md`; user-facing changes go in 
 - `./gradlew runData` — regenerate `src/generated/resources` (tags). Re-run after changing the tags providers and
   commit the generated files.
 - `publish.sh` — publishes to maven local and triggers the GitHub `publish.yaml` workflow on the current branch.
+
+## Website & Wiki
+
+The website source (if any) is in `D:\Programming\Web Creations\Website\insane96.eu` (git repository, remote `Insane96/Website`). This mod's page is in `projects\mods\<modid>\`, with one folder per Minecraft version.  
+The wiki source (if any) is in this repo's parent folder under `<mod_name>.wiki`.
+
+## Changelog
+
+Don't mention config option names in `changelog.md`: describe the change in gameplay terms only (e.g. "now get 2 sockets by default", not "`defaultSockets` config option").
